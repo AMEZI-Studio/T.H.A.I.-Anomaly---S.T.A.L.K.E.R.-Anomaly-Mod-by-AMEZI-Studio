@@ -37,6 +37,6 @@
 ## 👏 เครดิต (Credits)
 * **พัฒนาและแปลภาษาไทยโดย:** ทีมงาน AMEZI Studio
   - แปลภาษา/ทดสอบระบบ: 9NOOPER
-  - อนุเคราะห์เครื่องมือ: AULGZ
+  - อนุเคราะห์เครื่องมือ: [xX-AULGZ-Xx](https://github.com/xX-AULGZ-Xx)
   - ผู้ช่วยทดสอบ: GeneralGriffin
 * **เกมต้นฉบับ:** GSC Game World & S.T.A.L.K.E.R. Anomaly Team
