@@ -1,9 +1,5 @@
 ☢️ T.H.A.I. Anomaly — S.T.A.L.K.E.R. Anomaly Mod ☢️
 
-![Status](https://shields.io)
-![Game](https://shields.io)
-![Language](https://shields.io)
-
 ม็อดภาษาไทยสำหรับเกม **S.T.A.L.K.E.R. Anomaly** พัฒนาโดย **AMEZI Studio** เพื่อยกระดับประสบการณ์การเอาชีวิตรอดในเขตหวงห้าม (The Zone) ให้เข้าใจเนื้อเรื่อง ภารกิจ และระบบต่างๆ ได้ง่ายยิ่งขึ้น
 
 ---
