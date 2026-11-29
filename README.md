@@ -1,3 +1,5 @@
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/03270a04-deb9-4371-a9f2-7b606531fc46" />
+
 ☢️ T.H.A.I. Anomaly — S.T.A.L.K.E.R. Anomaly Mod ☢️
 
 ม็อดภาษาไทยสำหรับเกม **S.T.A.L.K.E.R. Anomaly** พัฒนาโดย **AMEZI Studio** เพื่อยกระดับประสบการณ์การเอาชีวิตรอดในเขตหวงห้าม (The Zone) ให้เข้าใจเนื้อเรื่อง ภารกิจ และระบบต่างๆ ได้ง่ายยิ่งขึ้น
