@@ -1,6 +1,6 @@
-<img width="1920" height="1080" alt="T.H.A.I. Anomaly — Full Release V1.0" src="assets/banner_full_release.jpg" />
+<img width="1920" height="1080" alt="T.H.A.I. Anomaly — Release V1.1" src="assets/banner_full_release.jpg" />
 
-☢️ T.H.A.I. Anomaly — S.T.A.L.K.E.R. Anomaly (Full Release V1.0) ☢️
+☢️ T.H.A.I. Anomaly — S.T.A.L.K.E.R. Anomaly (Release V1.1) ☢️
 
 ม็อดภาษาไทยเต็มรูปแบบสำหรับเกม **S.T.A.L.K.E.R. Anomaly** พัฒนาโดย **AMEZI Studio** เพื่อยกระดับประสบการณ์การเอาชีวิตรอดในเขตหวงห้าม (The Zone) ให้เข้าใจเนื้อเรื่อง ภารกิจ และระบบต่างๆ ได้อย่างสมบูรณ์
 
@@ -23,13 +23,20 @@
 * **MCM 1.7.2+** (Mod Configuration Menu) — โดย **RavenAscendant** (ร่วมพัฒนา: Tronex, dph-hcl, Catspaw, HarukaSai, Frir)
 * **xrRazom V1.5+** (S.T.A.L.K.E.R. Anomaly Co-op & xAGNA) — โดย **xrRazom Team** ([ModDB](https://www.moddb.com/mods/xrrazom-stalker-anomaly-co-op))
 * **Enhanced Graphical UI** (EGUI v0.6.6a) — โดย **INC (IncBox)** ([ModDB](https://www.moddb.com/mods/stalker-anomaly/addons/enhanced-gui))
+* **Food, Drug and Drinks Animations** (FDDA v0.9b) — โดย **Feel_Fried** ([ModDB](https://www.moddb.com/mods/stalker-anomaly/addons/food-drug-and-drinks-animations-reuploaded/))
+* **FDDA Redone** (v1.4.1) — โดย **lizzardman** (พัฒนาต่อจาก FDDA โดย Feel_Fried)
+* **Boomsticks and Sharpsticks** (BaS) — โดย **Mich (Mich_Cartman)** และทีมงาน BaS ([ModDB](https://www.moddb.com/mods/stalker-anomaly/addons/boomsticks-and-sharpsticks))
+* **Sorting Plus** — โดย **RavenAscendant**
+* **Modded Exes (2026.11.27)** (X-Ray Monolith) — โดย **themrdemonized** และทีมผู้พัฒนา ([GitHub](https://github.com/themrdemonized/xray-monolith))
+* **Quick Slots Plus** — โดย **RavenAscendant** ([ModDB](https://www.moddb.com/mods/stalker-anomaly/addons/quickslotsplus))
+* **Screen Space Shaders (Update 23.5)** — โดย **Ascii1457** ([ModDB](https://www.moddb.com/mods/stalker-anomaly/addons/screen-space-shaders))
 
 ---
 
 📥 **วิธีดาวน์โหลดและติดตั้ง (Installation)** 📥
 
-1. ไปที่หน้า **Releases** ทางด้านขวามือของหน้านี้ แล้วเลือก **Full Release V1.0** (`v1.0`)
-2. ดาวน์โหลดไฟล์ `T.H.A.I.Anomaly.-.Release.V1.0.zip` จากส่วน **Assets**
+1. ไปที่หน้า **Releases** ทางด้านขวามือของหน้านี้ แล้วเลือก **Release V1.1** (`v1.1`)
+2. ดาวน์โหลดไฟล์ `T.H.A.I.Anomaly.-.Release.V1.1.zip` จากส่วน **Assets**
 3. นำไฟล์ zip ที่ดาวน์โหลดมา ไปติดตั้งผ่าน **Mod Organizer 2** (ปุ่ม *"Install a new mod from an archive"* ด้านบนของหน้าต่างโปรแกรม หรือแตกไฟล์ลงในโฟลเดอร์ `mods` ของ MO2)
 4. จัดลำดับม็อด **T.H.A.I. Anomaly** ให้อยู่ด้านล่าง/มี Priority สูงกว่าม็อดเสริม UI อื่นๆ จากนั้นเข้าเล่นเกมผ่าน Mod Organizer 2
 
@@ -39,7 +46,7 @@
 
 ## 🛠️ เวอร์ชันที่รองรับ (Compatibility)
 * รองรับ **S.T.A.L.K.E.R. Anomaly เวอร์ชัน 1.5.3+**
-* สถานะปัจจุบัน: **Full Release V1.0** (แปลเนื้อหาหลัก เนื้อเรื่องเสริม ภารกิจ บทสนทนา คู่มือ PDA ไอเทม รูปภาพ UI และข้อความระบบครบถ้วน 100%)
+* สถานะปัจจุบัน: **Release V1.1** (แปลเนื้อหาหลัก เนื้อเรื่องเสริม ภารกิจ บทสนทนา คู่มือ PDA ไอเทม รูปภาพ UI และข้อความระบบครบถ้วน 100% พร้อมรองรับม็อดเสริม FDDA, FDDA Redone, BaS, Sorting Plus, Modded Exes 2026.11.27, Quick Slots Plus และ Screen Space Shaders 23.5)
 
 ---
 
@@ -54,4 +61,4 @@
   - อนุเคราะห์เครื่องมือ: [xX-AULGZ-Xx](https://github.com/xX-AULGZ-Xx)
   - ผู้ช่วยทดสอบ: GeneralGriffin
 * **เกมต้นฉบับ:** GSC Game World & S.T.A.L.K.E.R. Anomaly Team
-* **เจ้าของผลงาน Mod เสริมที่รองรับ:** FenêtreXxMagique, demonized, RavenAscendant, xrRazom Team และ INC (IncBox)
+* **เจ้าของผลงาน Mod เสริมที่รองรับ:** FenêtreXxMagique, demonized, RavenAscendant, xrRazom Team, INC (IncBox), Feel_Fried, lizzardman, Mich (BaS Team) และ Ascii1457
