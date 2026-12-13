@@ -1,3 +1,5 @@
+<img width="2720" height="1530" alt="Gemini_Generated_Image_5ilx6c5ilx6c5ilx" src="https://github.com/user-attachments/assets/f451df93-0cf4-4881-8668-e0ea795e3345" />
+
 <img width="1920" height="1080" alt="T.H.A.I. Anomaly — Release V1.1" src="assets/banner_full_release.jpg" />
 
 ☢️ T.H.A.I. Anomaly — S.T.A.L.K.E.R. Anomaly (Release V1.1) ☢️
