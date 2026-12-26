@@ -1,8 +1,6 @@
-<img width="2720" height="1530" alt="Gemini_Generated_Image_5ilx6c5ilx6c5ilx" src="https://github.com/user-attachments/assets/f451df93-0cf4-4881-8668-e0ea795e3345" />
+<img width="1920" height="1080" alt="T.H.A.I. Anomaly — Release V1.2" src="assets/banner_full_release.jpg" />
 
-<img width="1920" height="1080" alt="T.H.A.I. Anomaly — Release V1.1" src="assets/banner_full_release.jpg" />
-
-☢️ T.H.A.I. Anomaly — S.T.A.L.K.E.R. Anomaly (Release V1.1) ☢️
+☢️ T.H.A.I. Anomaly — S.T.A.L.K.E.R. Anomaly (Release V1.2) ☢️
 
 ม็อดภาษาไทยเต็มรูปแบบสำหรับเกม **S.T.A.L.K.E.R. Anomaly** พัฒนาโดย **AMEZI Studio** เพื่อยกระดับประสบการณ์การเอาชีวิตรอดในเขตหวงห้าม (The Zone) ให้เข้าใจเนื้อเรื่อง ภารกิจ และระบบต่างๆ ได้อย่างสมบูรณ์
 
@@ -32,13 +30,14 @@
 * **Modded Exes (2026.11.27)** (X-Ray Monolith) — โดย **themrdemonized** และทีมผู้พัฒนา ([GitHub](https://github.com/themrdemonized/xray-monolith))
 * **Quick Slots Plus** — โดย **RavenAscendant** ([ModDB](https://www.moddb.com/mods/stalker-anomaly/addons/quickslotsplus))
 * **Screen Space Shaders (Update 23.5)** — โดย **Ascii1457** ([ModDB](https://www.moddb.com/mods/stalker-anomaly/addons/screen-space-shaders))
+* **Anomaly Together 3.0** (S.T.A.L.K.E.R. Anomaly Co-op & Immersive Stalker) — โดย **Anomaly Together Team**
 
 ---
 
 📥 **วิธีดาวน์โหลดและติดตั้ง (Installation)** 📥
 
-1. ไปที่หน้า **Releases** ทางด้านขวามือของหน้านี้ แล้วเลือก **Release V1.1** (`v1.1`)
-2. ดาวน์โหลดไฟล์ `T.H.A.I.Anomaly.-.Release.V1.1.zip` จากส่วน **Assets**
+1. ไปที่หน้า **Releases** ทางด้านขวามือของหน้านี้ แล้วเลือก **Release V1.2** (`v1.2`)
+2. ดาวน์โหลดไฟล์ `T.H.A.I.Anomaly.-.Release.V1.2.zip` จากส่วน **Assets**
 3. นำไฟล์ zip ที่ดาวน์โหลดมา ไปติดตั้งผ่าน **Mod Organizer 2** (ปุ่ม *"Install a new mod from an archive"* ด้านบนของหน้าต่างโปรแกรม หรือแตกไฟล์ลงในโฟลเดอร์ `mods` ของ MO2)
 4. จัดลำดับม็อด **T.H.A.I. Anomaly** ให้อยู่ด้านล่าง/มี Priority สูงกว่าม็อดเสริม UI อื่นๆ จากนั้นเข้าเล่นเกมผ่าน Mod Organizer 2
 
@@ -48,7 +47,7 @@
 
 ## 🛠️ เวอร์ชันที่รองรับ (Compatibility)
 * รองรับ **S.T.A.L.K.E.R. Anomaly เวอร์ชัน 1.5.3+**
-* สถานะปัจจุบัน: **Release V1.1** (แปลเนื้อหาหลัก เนื้อเรื่องเสริม ภารกิจ บทสนทนา คู่มือ PDA ไอเทม รูปภาพ UI และข้อความระบบครบถ้วน 100% พร้อมรองรับม็อดเสริม FDDA, FDDA Redone, BaS, Sorting Plus, Modded Exes 2026.11.27, Quick Slots Plus และ Screen Space Shaders 23.5)
+* สถานะปัจจุบัน: **Release V1.2** (แปลเนื้อหาหลัก เนื้อเรื่องเสริม ภารกิจ บทสนทนา คู่มือ PDA ไอเทม รูปภาพ UI และข้อความระบบครบถ้วน 100% พร้อมรองรับม็อดเสริม FDDA, FDDA Redone, BaS, Sorting Plus, Modded Exes 2026.11.27, Quick Slots Plus, Screen Space Shaders 23.5 และ Anomaly Together 3.0)
 
 ---
 
@@ -63,4 +62,4 @@
   - อนุเคราะห์เครื่องมือ: [xX-AULGZ-Xx](https://github.com/xX-AULGZ-Xx)
   - ผู้ช่วยทดสอบ: GeneralGriffin
 * **เกมต้นฉบับ:** GSC Game World & S.T.A.L.K.E.R. Anomaly Team
-* **เจ้าของผลงาน Mod เสริมที่รองรับ:** FenêtreXxMagique, demonized, RavenAscendant, xrRazom Team, INC (IncBox), Feel_Fried, lizzardman, Mich (BaS Team) และ Ascii1457
+* **เจ้าของผลงาน Mod เสริมที่รองรับ:** FenêtreXxMagique, demonized, RavenAscendant, xrRazom Team, INC (IncBox), Feel_Fried, lizzardman, Mich (BaS Team), Ascii1457 และ Anomaly Together Team
