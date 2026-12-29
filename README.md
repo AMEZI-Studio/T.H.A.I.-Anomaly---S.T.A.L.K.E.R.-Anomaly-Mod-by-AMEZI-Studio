@@ -1,6 +1,6 @@
-<img width="1920" height="1080" alt="T.H.A.I. Anomaly — Release V1.2" src="assets/banner_full_release.jpg" />
+<img width="1920" height="1080" alt="T.H.A.I. Anomaly — Release V1.2.1" src="assets/banner_full_release.jpg" />
 
-☢️ T.H.A.I. Anomaly — S.T.A.L.K.E.R. Anomaly (Release V1.2) ☢️
+☢️ T.H.A.I. Anomaly — S.T.A.L.K.E.R. Anomaly (Release V1.2.1) ☢️
 
 ม็อดภาษาไทยเต็มรูปแบบสำหรับเกม **S.T.A.L.K.E.R. Anomaly** พัฒนาโดย **AMEZI Studio** เพื่อยกระดับประสบการณ์การเอาชีวิตรอดในเขตหวงห้าม (The Zone) ให้เข้าใจเนื้อเรื่อง ภารกิจ และระบบต่างๆ ได้อย่างสมบูรณ์
 
@@ -36,8 +36,8 @@
 
 📥 **วิธีดาวน์โหลดและติดตั้ง (Installation)** 📥
 
-1. ไปที่หน้า **Releases** ทางด้านขวามือของหน้านี้ แล้วเลือก **Release V1.2** (`v1.2`)
-2. ดาวน์โหลดไฟล์ `T.H.A.I.Anomaly.-.Release.V1.2.zip` จากส่วน **Assets**
+1. ไปที่หน้า **Releases** ทางด้านขวามือของหน้านี้ แล้วเลือก **Release V1.2.1** (`v1.2.1`)
+2. ดาวน์โหลดไฟล์ `T.H.A.I.Anomaly.-.Release.V1.2.1.zip` จากส่วน **Assets**
 3. นำไฟล์ zip ที่ดาวน์โหลดมา ไปติดตั้งผ่าน **Mod Organizer 2** (ปุ่ม *"Install a new mod from an archive"* ด้านบนของหน้าต่างโปรแกรม หรือแตกไฟล์ลงในโฟลเดอร์ `mods` ของ MO2)
 4. จัดลำดับม็อด **T.H.A.I. Anomaly** ให้อยู่ด้านล่าง/มี Priority สูงกว่าม็อดเสริม UI อื่นๆ จากนั้นเข้าเล่นเกมผ่าน Mod Organizer 2
 
@@ -47,7 +47,7 @@
 
 ## 🛠️ เวอร์ชันที่รองรับ (Compatibility)
 * รองรับ **S.T.A.L.K.E.R. Anomaly เวอร์ชัน 1.5.3+**
-* สถานะปัจจุบัน: **Release V1.2** (แปลเนื้อหาหลัก เนื้อเรื่องเสริม ภารกิจ บทสนทนา คู่มือ PDA ไอเทม รูปภาพ UI และข้อความระบบครบถ้วน 100% พร้อมรองรับม็อดเสริม FDDA, FDDA Redone, BaS, Sorting Plus, Modded Exes 2026.11.27, Quick Slots Plus, Screen Space Shaders 23.5 และ Anomaly Together 3.0)
+* สถานะปัจจุบัน: **Release V1.2.1** (แปลเนื้อหาหลัก เนื้อเรื่องเสริม ภารกิจ บทสนทนา คู่มือ PDA ไอเทม รูปภาพ UI และข้อความระบบครบถ้วน 100% พร้อมรองรับม็อดเสริม FDDA, FDDA Redone, BaS, Sorting Plus, Modded Exes 2026.11.27, Quick Slots Plus, Screen Space Shaders 23.5 และ Anomaly Together 3.0 — แก้ `st_at_downed_self` เป็น `YOU ARE WOUNDED` ชั่วคราวเพื่อเลี่ยงภาษาต่างดาวใน AT 3.0)
 
 ---
 
